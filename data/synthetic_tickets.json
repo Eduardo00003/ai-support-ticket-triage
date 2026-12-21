@@ -1,0 +1,302 @@
+[
+  {
+    "id": "TKT-001",
+    "subject": "Duplicate charge",
+    "description": "I was charged twice for my monthly subscription.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-002",
+    "subject": "Invoice download",
+    "description": "The invoice for last month is missing from billing settings.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-003",
+    "subject": "Refund status",
+    "description": "I requested a refund last week and need an update.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-004",
+    "subject": "Payment declined",
+    "description": "My payment was declined even though the card is valid.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-005",
+    "subject": "Wrong subscription tier",
+    "description": "The subscription invoice lists a premium plan I did not choose.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-006",
+    "subject": "Annual billing question",
+    "description": "Can I switch my subscription to annual billing?",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-007",
+    "subject": "Tax on invoice",
+    "description": "Our invoice includes tax despite our exemption paperwork.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-008",
+    "subject": "Cancel renewal",
+    "description": "Please cancel the subscription before the next charge.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-009",
+    "subject": "Unexpected charge",
+    "description": "There is a charge on my statement after cancellation.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-010",
+    "subject": "Payment receipt",
+    "description": "Please send a receipt for the payment made yesterday.",
+    "label": "billing"
+  },
+  {
+    "id": "TKT-011",
+    "subject": "Password reset",
+    "description": "The password recovery link has expired before I could use it.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-012",
+    "subject": "Cannot login",
+    "description": "I cannot login with my current credentials.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-013",
+    "subject": "2FA device lost",
+    "description": "I replaced my phone and no longer have my 2FA codes.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-014",
+    "subject": "Account locked",
+    "description": "My account is locked after several unsuccessful attempts.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-015",
+    "subject": "Update email address",
+    "description": "I need to change the email address associated with my profile.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-016",
+    "subject": "Sign in loop",
+    "description": "The sign in page sends me back to the same screen.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-017",
+    "subject": "Account invitation",
+    "description": "My teammate has not received their account invitation.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-018",
+    "subject": "Password policy",
+    "description": "What are the minimum requirements for a new password?",
+    "label": "account"
+  },
+  {
+    "id": "TKT-019",
+    "subject": "Remove account",
+    "description": "Please explain how to delete my account and profile.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-020",
+    "subject": "Login session expired",
+    "description": "My login session expires every few minutes.",
+    "label": "account"
+  },
+  {
+    "id": "TKT-021",
+    "subject": "Upload fails",
+    "description": "The file upload stops halfway through a large attachment.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-022",
+    "subject": "App crash",
+    "description": "The desktop app will crash whenever I open the report.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-023",
+    "subject": "Slow dashboard",
+    "description": "The dashboard is slow and takes a minute to display charts.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-024",
+    "subject": "Server error",
+    "description": "The report endpoint returns an error with status 500.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-025",
+    "subject": "Service outage",
+    "description": "An outage is preventing all users from opening the workspace.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-026",
+    "subject": "Search bug",
+    "description": "There is a bug where search results disappear after sorting.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-027",
+    "subject": "Request timeout",
+    "description": "The export runs into a timeout after thirty seconds.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-028",
+    "subject": "Broken attachment preview",
+    "description": "The attachment preview is broken for PDF files.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-029",
+    "subject": "Sync error",
+    "description": "A sync error prevents recent edits from appearing on mobile.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-030",
+    "subject": "App freezes",
+    "description": "The desktop application becomes unresponsive when opening a large workspace.",
+    "label": "technical"
+  },
+  {
+    "id": "TKT-031",
+    "subject": "Dark mode",
+    "description": "Please add a dark mode option to the dashboard.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-032",
+    "subject": "Calendar integration",
+    "description": "We would like an integration with our team calendar.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-033",
+    "subject": "Bulk edit feature",
+    "description": "A bulk edit feature would help us maintain many records.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-034",
+    "subject": "Saved views request",
+    "description": "Please add saved views for frequently used filters.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-035",
+    "subject": "Custom fields",
+    "description": "We would like custom fields for our customer records.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-036",
+    "subject": "Keyboard shortcuts",
+    "description": "Please add keyboard shortcuts for common navigation actions.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-037",
+    "subject": "Mobile widgets",
+    "description": "A feature for home screen widgets would be useful.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-038",
+    "subject": "Scheduled reports",
+    "description": "We would like scheduled reports delivered each Monday.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-039",
+    "subject": "Team templates",
+    "description": "Please add shared templates for our entire team.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-040",
+    "subject": "More colors",
+    "description": "It would be great to have additional colors for project labels.",
+    "label": "feature_request"
+  },
+  {
+    "id": "TKT-041",
+    "subject": "Office hours",
+    "description": "What are the hours for your customer support team?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-042",
+    "subject": "Training materials",
+    "description": "Where can I find introductory guides for new teammates?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-043",
+    "subject": "Contact sales",
+    "description": "Who should I contact to discuss a company-wide purchase?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-044",
+    "subject": "Product documentation",
+    "description": "Where is the documentation for workspace administration?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-045",
+    "subject": "Thank you",
+    "description": "Your support team was very helpful with our onboarding.",
+    "label": "general"
+  },
+  {
+    "id": "TKT-046",
+    "subject": "Supported languages",
+    "description": "Which languages are available in the application?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-047",
+    "subject": "Company address",
+    "description": "Where can I find the mailing address for your company?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-048",
+    "subject": "Getting started",
+    "description": "Can you point me toward the initial setup walkthrough?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-049",
+    "subject": "Accessibility resources",
+    "description": "Where can I read about accessibility in your product?",
+    "label": "general"
+  },
+  {
+    "id": "TKT-050",
+    "subject": "Support channels",
+    "description": "Is telephone support available for our team?",
+    "label": "general"
+  }
+]

@@ -1,0 +1,61 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Ticket triage Lambda demo (ephemeral SQLite; not durable production storage)
+Parameters:
+  ApiKey:
+    Type: String
+    NoEcho: true
+    MinLength: 24
+    Description: Required X-API-Key value for ticket endpoints
+  Provider:
+    Type: String
+    Default: demo
+    AllowedValues: [demo, bedrock]
+  ModelId:
+    Type: String
+    Default: ''
+  BedrockResourceArn:
+    Type: String
+    Default: ''
+    Description: Exact model or inference-profile ARN authorized for invocation
+Conditions:
+  UseBedrock: !Equals [!Ref Provider, bedrock]
+Resources:
+  TriageFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: app.main.handler
+      Runtime: python3.13
+      MemorySize: 512
+      Timeout: 90
+      ReservedConcurrentExecutions: 1
+      Environment:
+        Variables:
+          TRIAGE_DB_PATH: /tmp/triage/tickets.db
+          TRIAGE_PROVIDER: !Ref Provider
+          TRIAGE_MODEL_ID: !Ref ModelId
+          TRIAGE_API_KEY: !Ref ApiKey
+          TRIAGE_AWS_REGION: !Ref AWS::Region
+      Policies:
+        - !If
+          - UseBedrock
+          - Statement:
+              - Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource: !Ref BedrockResourceArn
+          - !Ref AWS::NoValue
+      Events:
+        Root:
+          Type: HttpApi
+          Properties:
+            Path: /
+            Method: ANY
+        Proxy:
+          Type: HttpApi
+          Properties:
+            Path: /{proxy+}
+            Method: ANY
+Outputs:
+  Endpoint:
+    Value: !Sub https://${ServerlessHttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/

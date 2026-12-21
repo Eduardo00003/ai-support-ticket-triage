@@ -1,0 +1,309 @@
+{
+  "provider": "demo",
+  "dataset": "synthetic author-labeled fixture; not a held-out benchmark",
+  "total": 50,
+  "correct": 48,
+  "agreement": 0.96,
+  "results": [
+    {
+      "id": "TKT-001",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-002",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-003",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-004",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-005",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-006",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-007",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-008",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-009",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-010",
+      "expected": "billing",
+      "predicted": "billing",
+      "match": true
+    },
+    {
+      "id": "TKT-011",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-012",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-013",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-014",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-015",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-016",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-017",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-018",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-019",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-020",
+      "expected": "account",
+      "predicted": "account",
+      "match": true
+    },
+    {
+      "id": "TKT-021",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-022",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-023",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-024",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-025",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-026",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-027",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-028",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-029",
+      "expected": "technical",
+      "predicted": "technical",
+      "match": true
+    },
+    {
+      "id": "TKT-030",
+      "expected": "technical",
+      "predicted": "general",
+      "match": false
+    },
+    {
+      "id": "TKT-031",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-032",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-033",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-034",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-035",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-036",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-037",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-038",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-039",
+      "expected": "feature_request",
+      "predicted": "feature_request",
+      "match": true
+    },
+    {
+      "id": "TKT-040",
+      "expected": "feature_request",
+      "predicted": "general",
+      "match": false
+    },
+    {
+      "id": "TKT-041",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-042",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-043",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-044",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-045",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-046",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-047",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-048",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-049",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    },
+    {
+      "id": "TKT-050",
+      "expected": "general",
+      "predicted": "general",
+      "match": true
+    }
+  ]
+}
